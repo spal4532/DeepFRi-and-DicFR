@@ -13,9 +13,11 @@ dependencies:
 - pandas
 - scikit-learn 
 - scipy
+- pillow
 - pip
 - pip:
         - ai.cdas
         - tensorflow-macos
         - tensorflow-metal
         - keras
+        - streamlit
