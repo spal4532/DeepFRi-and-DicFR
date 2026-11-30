@@ -61,7 +61,6 @@ def create_hodogram_realFR_t_minus_24hr(st,et,imgPath):
             df= read_wind_mag( t_sp,t_s)
         except EmptyDataError:
             df= pd.DataFrame()
-        df= read_wind_mag( t_sp,t_s)
         if df['Bx'].isna().sum()/len(df.Bx)<=0.1 and df['By'].isna().sum()/len(df.By)<=0.1 and df['Bz'].isna().sum()/len(df.Bz)<=0.1:
             df=df.interpolate()
             bxn=df.Bx.rolling(window=l,step=l).mean()
